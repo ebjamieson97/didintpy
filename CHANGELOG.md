@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.12.0
+## 1.0.0
 
 First release: the native Python version of version 0.12.0 of the Julia package
 [DiDInt.jl](https://github.com/ebjamieson97/DiDInt.jl), with the same estimators, arguments, output columns and messages.

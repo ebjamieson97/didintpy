@@ -17,7 +17,7 @@ from .estimate_didint import didint
 from .plots import DiDIntPlot
 from .results import DiDIntResult, coef, coefnames, stderror
 
-__version__ = "0.12.0"
+__version__ = "1.0.0"
 
 __all__ = ["DiDIntError", "DiDIntPlot", "DiDIntResult", "DiDIntWarning", "coef", "coefnames", "didint", "didint_plot",
            "stderror"]

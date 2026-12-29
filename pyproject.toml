@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "didintpy"
-version = "0.12.0"
+version = "1.0.0"
 description = "Integrated difference-in-differences: ATT estimates when covariate effects vary by region, by time, or by both"
 readme = "README.md"
 requires-python = ">=3.10"
