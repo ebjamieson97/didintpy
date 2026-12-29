@@ -1,0 +1,70 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "didintpy"
+version = "0.12.0"
+description = "Integrated difference-in-differences: ATT estimates when covariate effects vary by region, by time, or by both"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Eric Jamieson", email = "ericbrucejamieson@gmail.com" }, { name = "Matthew D. Webb" }]
+maintainers = [{ name = "Eric Jamieson", email = "ericbrucejamieson@gmail.com" }]
+keywords = ["difference-in-differences", "econometrics", "causal inference", "event study", "parallel trends",
+            "randomization inference"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "pandas>=2.0",
+]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.7"]
+test = ["pytest>=7", "matplotlib>=3.7"]
+
+[project.urls]
+"Repository" = "https://github.com/ebjamieson97/didintpy"
+"Issues" = "https://github.com/ebjamieson97/didintpy/issues"
+"Julia package" = "https://github.com/ebjamieson97/DiDInt.jl"
+"Documentation of the method" = "https://ebjamieson97.github.io/DiDInt.jl/"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/didintpy"]
+
+[tool.hatch.build.targets.sdist]
+include = ["/src", "/tests", "/docs", "/README.md", "/CHANGELOG.md", "/LICENSE"]
+# (the figures of the documentation: 3 MB)
+exclude = ["/docs/figures"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--import-mode=importlib"
+pythonpath = ["tests"]
+filterwarnings = ["ignore::didintpy.DiDIntWarning"]
+
+[tool.ruff]
+line-length = 140
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]
+ignore = ["B905"]
+
+[tool.ruff.lint.per-file-ignores]
+# The tests take the shared pieces of tests/helpers.py with a star import
+"tests/*" = ["F403", "F405"]
