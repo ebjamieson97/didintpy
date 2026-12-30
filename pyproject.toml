@@ -10,8 +10,8 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
 license-files = ["LICENSE"]
-authors = [{ name = "Eric Jamieson", email = "ericbrucejamieson@gmail.com" }, { name = "Matthew D. Webb" }]
-maintainers = [{ name = "Eric Jamieson", email = "ericbrucejamieson@gmail.com" }]
+authors = [{ name = "Eric Jamieson" }, { name = "Matthew D. Webb" }]
+maintainers = [{ name = "Eric Jamieson" }]
 keywords = ["difference-in-differences", "econometrics", "causal inference", "event study", "parallel trends",
             "randomization inference"]
 classifiers = [
@@ -41,7 +41,7 @@ test = ["pytest>=7", "matplotlib>=3.7"]
 "Repository" = "https://github.com/ebjamieson97/didintpy"
 "Issues" = "https://github.com/ebjamieson97/didintpy/issues"
 "Julia package" = "https://github.com/ebjamieson97/DiDInt.jl"
-"Documentation of the method" = "https://ebjamieson97.github.io/DiDInt.jl/"
+"Documentation" = "https://github.com/ebjamieson97/didintpy/tree/main/docs"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/didintpy"]

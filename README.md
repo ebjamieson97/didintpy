@@ -183,14 +183,14 @@ The `plot_type` argument of `plot()` chooses the plot, and `plot()` returns a Ma
 figure = plot_data.plot(plot_type="event")
 ```
 
-![Event study plot](docs/figures/readme_event.png)
+![Event study plot](https://raw.githubusercontent.com/ebjamieson97/didintpy/main/docs/figures/readme_event.png)
 
 ```python
 # Conditional parallel trends: the covariate-adjusted mean outcome of every region, under each ccc option
 figure = plot_data.plot(plot_type="conditional")
 ```
 
-![Conditional parallel trends plot](docs/figures/readme_conditional.png)
+![Conditional parallel trends plot](https://raw.githubusercontent.com/ebjamieson97/didintpy/main/docs/figures/readme_conditional.png)
 
 ```python
 # Conditional parallel trends as changes since the pre-treatment period, here for treated region 72
@@ -198,7 +198,7 @@ figure = plot_data.plot(plot_type="conditional")
 figure = plot_data.plot(plot_type="conditional2", treated_regions=72)
 ```
 
-![Conditional parallel trends plot of changes since the pre-treatment period](docs/figures/readme_conditional2.png)
+![Conditional parallel trends plot of changes since the pre-treatment period](https://raw.githubusercontent.com/ebjamieson97/didintpy/main/docs/figures/readme_conditional2.png)
 
 ```python
 # Integrated parallel trends (ccc="int"): each treated region next to the average of its control
@@ -206,14 +206,14 @@ figure = plot_data.plot(plot_type="conditional2", treated_regions=72)
 figure = plot_data.plot(plot_type="integrated")
 ```
 
-![Integrated parallel trends plot](docs/figures/readme_integrated.png)
+![Integrated parallel trends plot](https://raw.githubusercontent.com/ebjamieson97/didintpy/main/docs/figures/readme_integrated.png)
 
 ```python
 # Integrated parallel trends as changes since the pre-treatment period
 figure = plot_data.plot(plot_type="integrated2")
 ```
 
-![Integrated parallel trends plot of changes since the pre-treatment period](docs/figures/readme_integrated2.png)
+![Integrated parallel trends plot of changes since the pre-treatment period](https://raw.githubusercontent.com/ebjamieson97/didintpy/main/docs/figures/readme_integrated2.png)
 
 There are more options: selecting treated regions and `ccc` options, one panel per treated region for the conditional parallel
 trends, each control region instead of their average, equal weights, and not-yet-treated regions as controls.
